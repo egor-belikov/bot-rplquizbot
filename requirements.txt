@@ -1,0 +1,11 @@
+# requirements.txt
+flask
+flask_socketio
+flask_sqlalchemy
+glicko2
+fuzzywuzzy
+python-Levenshtein
+eventlet
+gunicorn
+psycopg2-binary
+aiogram==3.10.0  # <-- ДОБАВЬ ЭТУ СТРОКУ
